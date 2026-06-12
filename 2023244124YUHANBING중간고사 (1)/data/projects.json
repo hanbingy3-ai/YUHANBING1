@@ -1,0 +1,68 @@
+[
+  {
+    "id": "sound-visualization",
+    "title": "실시간 사운드 비주얼라이제이션",
+    "thumbnail": "LBXX.png",
+    "role": "TouchDesigner 프로그래밍 / 개인작 (기여도 100%)",
+    "featured": true,
+    "detailImages": [
+      "images/project001_pic01.avif",
+      "images/project001_pic02.avif"
+    ],
+    "description": "오디오 주파수 대역을 실시간으로 분석하여 파티클의 움직임으로 치환하는 인터랙티브 작업입니다. TouchDesigner를 활용해 시각적 피드백을 설계했으며, 소리의 질감이 어떻게 시각적인 입체감으로 변환될 수 있는지 연구한 결과물입니다."
+  },
+  {
+    "id": "interactive-web-art",
+    "title": "인터랙티브 웹 미디어 아트",
+    "thumbnail": "LBXX1.png",
+    "role": "웹 인터랙션 디자인 / 개인작 (기여도 100%)",
+    "featured": false,
+    "detailImages": [],
+    "description": "두 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  },
+  {
+    "id": "project-3",
+    "title": "프로젝트3",
+    "thumbnail": "LBXX2.png",
+    "role": "역할 / 기여도를 작성하세요",
+    "featured": false,
+    "detailImages": [],
+    "description": "세 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  },
+  {
+    "id": "project-4",
+    "title": "프로젝트4",
+    "thumbnail": "LBXX3.png",
+    "role": "역할 / 기여도를 작성하세요",
+    "featured": false,
+    "detailImages": [],
+    "description": "네 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  },
+  {
+    "id": "project-5",
+    "title": "프로젝트5",
+    "thumbnail": "LBXX4.jpg",
+    "role": "역할 / 기여도를 작성하세요",
+    "featured": false,
+    "detailImages": [],
+    "description": "다섯 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  },
+  {
+    "id": "project-6",
+    "title": "프로젝트6",
+    "thumbnail": "LBXX5.jpg",
+    "role": "역할 / 기여도를 작성하세요",
+    "featured": false,
+    "detailImages": [],
+    "description": "여섯 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  },
+  {
+    "id": "project-7",
+    "title": "프로젝트7",
+    "thumbnail": "LBXX7.jpg",
+    "role": "역할 / 기여도를 작성하세요",
+    "featured": false,
+    "detailImages": [],
+    "description": "일곱 번째 프로젝트 상세 내용입니다. 여기에 프로젝트 설명을 작성하세요."
+  }
+]
